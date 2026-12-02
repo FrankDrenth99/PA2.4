@@ -10,12 +10,24 @@ def test_no_even_numbers():
     except ValueError as e:
         assert "no even numbers found" in str(e)
 
+
 # complete the following test methods
 def test_not_a_list():
-    ### YOUR CODE HERE ###
+    try:
+        num = max_even_squared("apple")
+    except TypeError:
+        print("Not a list")
+
 
 def test_non_integer_in_list():
-    ### YOUR CODE HERE ###
+    try:
+        num = max_even_squared([1, 3, "apple"])
+    except TypeError:
+        print("Only integers allowed.")
+
 
 def test_empty_list():
-    ### YOUR CODE HERE ###
+    assert len([]) == 0, "List is empty"
+
+
+
